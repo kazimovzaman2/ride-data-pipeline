@@ -1,4 +1,4 @@
-# 🚖 Spark + Airflow Taxi Data Pipeline
+# Spark + Airflow Taxi Data Pipeline
 
 A real-time data processing pipeline that generates realistic NYC taxi trip data and processes it using Apache Spark and Apache Airflow.
 
